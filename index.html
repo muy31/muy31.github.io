@@ -1,143 +1,152 @@
-<!DOCTYPE HTML>
-<!--
-	Hyperspace by HTML5 UP
-	html5up.net | @ajlkn
-	Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
--->
-<html>
-	<head>
-		<title>A Programming Portfolio by Muyi Aghedo</title>
-		<meta charset="utf-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
-		<link rel="preconnect" href="https://fonts.googleapis.com">
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-		<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-		<link rel="stylesheet" href="assets/css/main.css" />
-		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
-	</head>
-	<body class="is-preload">
-
-		<!-- Sidebar -->
-			<section id="sidebar">
-				<div class="inner">
-					<nav>
-						<ul>
-							<li><a href="#intro">Front Page</a></li>
-							<li><a href="#one">About Me</a></li>
-							<li><a href="#two">My Projects</a></li>
-							<li><a href="#three">Contact Info</a></li>
-						</ul>
-					</nav>
-				</div>
-			</section>
-
-		<!-- Wrapper -->
-			<div id="wrapper">
-
-				<!-- Intro -->
-				<section id="intro" class="wrapper style1 fullscreen fade-up">
-					<div class="inner">
-						<a href="https://www.linkedin.com/in/muyibolanle-aghedo-35ab59212/" target="_blank">
-							<div class="self-portrait"> <img src="images/photo.jpg" alt="Muyi's LinkedIn Profile'" style="float:right;width:200px;border: 1px solid #ddd;padding: 5px; border-radius:50%;"></div>
-						</a>
-						<h1>Muyi Aghedo's Portfolio</h1>
-						<p></p>
-						<ul class="actions">
-							<li><a href="#one" class="button scrolly">Learn more</a></li>
-						</ul>
-					</div>
-				</section>
-
-				<!-- One -->
-				<section id="one" class="wrapper style1 fade-up">
-					<div class="inner">
-						<h2>About Me</h2>
-						<p>
-							My name is Muyi Aghedo, and I'm an undergraduate at Yale University (class of '25) working towards a Bachelor's of Science in Computer Science. Welcome to my portfolio website!
-						</p>
-					</div>
-				</section>
-
-				<!-- Two -->
-				<section id="two" class="wrapper style2 spotlights">
-					<section>
-						<a href="coursework.html" class="image"><img src="images/math-fractal.jpg" alt="A fractal image" data-position="center center" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Course-Related Assignments</h2>
-								<p>A collection of cool things I've worked on in my coursework</p>
-								<ul class="actions">
-									<li><a href="coursework.html" class="button">Repositories</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-					<section>
-						<a href="projects.html" class="image"><img src="images/vector_field.jpg" alt="" data-position="25% 25%" /></a>
-						<div class="content">
-							<div class="inner">
-								<h2>Personal Projects</h2>
-								<p>A collection of projects I've worked on in my free time</p>
-								<ul class="actions">
-									<li><a href="projects.html" class="button">Repositories</a></li>
-								</ul>
-							</div>
-						</div>
-					</section>
-				</section>
-
-				<!-- Three -->
-				<section id="three" class="wrapper style1 fade-up">
-					<div class="inner">
-						<h2>Get In Touch!</h2>
-						<p></p>
-						<div class="split style1">
-						<section>
-							<ul class="contact">
-								<li>
-									<h3>Email</h3>
-									<p>
-										School: <a href="mailto: muyi.aghedo@yale.edu">muyi.aghedo@yale.edu</a><br />
-										Personal: <a href="mailto: muyibola.aghedo@gmail.com">muyibola.aghedo@gmail.com</a>
-									</p>
-								</li>
-								<li>
-									<h3>Social</h3>
-									<ul class="icons">
-										<!--
-										<li><a href="#" class="icon brands fa-twitter"><span class="label">Twitter</span></a></li>
-										<li><a href="#" class="icon brands fa-facebook-f"><span class="label">Facebook</span></a></li>
-										<li><a href="#" class="icon brands fa-instagram"><span class="label">Instagram</span></a></li>
-										-->
-										<li><a href="https://www.linkedin.com/in/muyibolanle-aghedo-35ab59212/" class="icon brands fa-linkedin-in"><span class="label">LinkedIn</span></a></li>
-										<li><a href="https://github.com/muy31" class="icon brands fa-github"><span class="label">GitHub</span></a></li>
-
-									</ul>
-								</li>
-							</ul>
-						</section>
-					</div>
-					</div>
-				</section>
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Portfolio of Muyibolanle Aghedo, Pittsburgh-based software engineer.">
+	<title>Muyibolanle Aghedo — Software Engineer</title>
+	<style>
+		:root {
+			--paper: #f5f3ed;
+			--ink: #1d2723;
+			--muted: #66716a;
+			--line: #d7d9d0;
+			--accent: #bd5838;
+			--green: #dce5d8;
+			--serif: Georgia, "Times New Roman", serif;
+			--sans: "Avenir Next", Avenir, "Segoe UI", sans-serif;
+		}
+		* { box-sizing: border-box; }
+		html { scroll-behavior: smooth; }
+		body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+		a { color: inherit; }
+		.wrap { width: min(1120px, calc(100% - 48px)); margin: auto; }
+		.topbar { min-height: 78px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); }
+		.brand { font-family: var(--serif); font-size: 19px; text-decoration: none; }
+		nav { display: flex; align-items: center; gap: 25px; }
+		nav a { font-size: 12px; text-decoration: none; color: var(--muted); }
+		nav a:hover, .text-link:hover { color: var(--accent); }
+		.hero { min-height: 610px; display: grid; grid-template-columns: 1.15fr .85fr; align-items: center; gap: 64px; padding: 78px 0 84px; }
+		.eyebrow, .label { text-transform: uppercase; letter-spacing: .14em; color: var(--accent); font-size: 10px; font-weight: 700; }
+		h1 { max-width: 700px; margin: 22px 0; font-family: var(--serif); font-size: clamp(54px, 7vw, 88px); font-weight: 400; line-height: .98; letter-spacing: -.055em; }
+		.hero-copy { max-width: 510px; color: var(--muted); font-size: 17px; line-height: 1.75; }
+		.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+		.button { display: inline-flex; min-height: 47px; align-items: center; justify-content: center; padding: 0 19px; border: 1px solid var(--ink); text-decoration: none; font-size: 12px; font-weight: 700; transition: .2s ease; }
+		.button.primary { background: var(--ink); color: var(--paper); }
+		.button:hover { transform: translateY(-2px); }
+		.portrait-wrap { position: relative; max-width: 390px; justify-self: end; }
+		.portrait-link { display: block; border-radius: 12px; }
+		.portrait-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+		.portrait-link img { display: block; width: 100%; aspect-ratio: .88; object-fit: cover; border-radius: 12px; filter: saturate(.72); transition: filter .2s ease; }
+		.portrait-link:hover img, .portrait-link:focus-visible img { filter: saturate(.72) brightness(.8); }
+		.portrait-note { position: absolute; right: -24px; bottom: 24px; width: 185px; padding: 17px; background: var(--green); font-size: 12px; line-height: 1.5; }
+		.portrait-note strong { display: block; font-size: 13px; }
+		.strip { padding: 17px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); color: var(--muted); font-size: 11px; letter-spacing: .06em; text-align: center; }
+		.strip span { margin: 0 13px; color: var(--accent); }
+		section.content { padding: 90px 0; border-bottom: 1px solid var(--line); }
+		.section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 30px; margin-bottom: 35px; }
+		h2 { margin: 10px 0 0; font-family: var(--serif); font-size: clamp(38px, 5vw, 56px); font-weight: 400; letter-spacing: -.04em; }
+		.section-head p { max-width: 410px; color: var(--muted); line-height: 1.7; }
+		.impact { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+		.impact article { min-height: 165px; padding: 27px; background: var(--paper); }
+		.impact strong { display: block; margin-bottom: 15px; color: var(--accent); font-family: var(--serif); font-size: 35px; font-weight: 400; }
+		.impact p { max-width: 460px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+		.timeline { border-top: 1px solid var(--line); }
+		.role { display: grid; grid-template-columns: 190px 1fr auto; gap: 28px; padding: 26px 0; border-bottom: 1px solid var(--line); }
+		.role time { color: var(--muted); font-size: 12px; }
+		.role h3 { margin: 0 0 6px; font-family: var(--serif); font-size: 23px; font-weight: 400; }
+		.role p { max-width: 670px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+		.role .place { color: var(--muted); font-size: 11px; text-align: right; }
+		.projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+		.project { min-height: 235px; padding: 27px; border: 1px solid var(--line); display: flex; flex-direction: column; justify-content: space-between; }
+		.project:nth-child(2) { background: var(--green); border-color: var(--green); }
+		.project h3 { margin: 13px 0 9px; font-family: var(--serif); font-size: 27px; font-weight: 400; }
+		.project p { max-width: 460px; margin: 0; color: var(--muted); font-size: 13px; line-height: 1.7; }
+		.text-link { display: inline-block; margin-top: 20px; color: var(--accent); font-size: 12px; font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+		.skill-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+		.skill-list li { padding: 9px 12px; border: 1px solid var(--line); color: var(--muted); font-size: 11px; }
+		.contact { display: flex; align-items: end; justify-content: space-between; gap: 35px; }
+		.contact p { max-width: 430px; color: var(--muted); line-height: 1.7; }
+		.contact-links { display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; }
+		footer { padding: 24px 0; color: var(--muted); font-size: 11px; }
+		@media (max-width: 760px) {
+			.wrap { width: min(100% - 36px, 560px); }
+			.topbar { align-items: flex-start; flex-direction: column; gap: 14px; padding: 20px 0; }
+			nav { flex-wrap: wrap; gap: 15px; }
+			.hero { min-height: auto; grid-template-columns: 1fr; gap: 35px; padding: 68px 0; }
+			.portrait-wrap { justify-self: start; width: min(78%, 330px); }
+			.portrait-note { right: -35px; }
+			.section-head, .contact { align-items: flex-start; flex-direction: column; }
+			.impact { grid-template-columns: 1fr; }
+			.impact article { min-height: 0; }
+			.role { grid-template-columns: 1fr auto; gap: 9px; }
+			.role time { grid-column: 1 / -1; }
+			.role .place { grid-column: 2; grid-row: 2; }
+			.role h3, .role p { grid-column: 1 / -1; }
+			.projects { grid-template-columns: 1fr; }
+			section.content { padding: 66px 0; }
+		}
+		@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+	</style>
+</head>
+<body>
+	<header class="wrap topbar">
+		<a class="brand" href="#home">Muyi Aghedo<span style="color:var(--accent)">.</span></a>
+		<nav aria-label="Main navigation">
+			<a href="#work">Work</a><a href="#experience">Experience</a><a href="#about">About</a><a href="#contact">Contact</a>
+		</nav>
+	</header>
+	<main>
+		<div class="wrap hero" id="home">
+			<div>
+				<div class="eyebrow">Software engineer · Pittsburgh, PA</div>
+				<h1>Thoughtful software. Real-world impact.</h1>
+				<p class="hero-copy">I’m Muyi, a full-stack software engineer with extensive backend depth. I've built scaled backend services, APIs, and UI experiences for financial products.</p>
+				<div class="actions"><a class="button primary" href="#work">Explore selected work ↓</a><a class="button" href="mailto:muyibola.aghedo@gmail.com">Get in touch</a></div>
 			</div>
-
-		<!-- Footer -->
-			<footer id="footer" class="wrapper style1-alt">
-				<div class="inner">
-					<ul class="menu">
-						<li>&copy; Muyi Aghedo. All rights reserved.</li>
-					</ul>
+			<div class="portrait-wrap">
+				<a class="portrait-link" href="https://www.linkedin.com/in/muyibolanle-aghedo-35ab59212/" target="_blank" rel="noreferrer" aria-label="Visit Muyibolanle Aghedo’s LinkedIn profile">
+					<img src="images/photo.jpg" alt="Portrait of Muyibolanle Aghedo">
+					<div class="portrait-note"><strong>Muyibolanle Aghedo</strong>Engineer, collaborator, and lifelong learner.</div>
+				</a>
+			</div>
+		</div>
+		<div class="strip">PYTHON <span>✳</span> TYPESCRIPT <span>✳</span> REACT <span>✳</span> AWS <span>✳</span> JAVA <span>✳</span> TERRAFORM</div>
+		<section class="content" id="work">
+			<div class="wrap">
+				<div class="section-head"><div><div class="label">Selected impact</div><h2>Built to matter.</h2></div><p>From partner integrations to internal tools, I like making complex systems easier to monitor and operate.</p></div>
+				<div class="impact">
+					<article><strong>10s of billions</strong><p>I help build and maintain the offer and reward APIs and offer ingestion services behind numo’s platform, which matches thousands of live rewards offers against tens of billions of card transactions each month.</p></article>
+					<article><strong>Zero to one</strong><p>Designed an asynchronous affiliate reward ingestion service, from partner file event to reward fulfillment.</p></article>
 				</div>
-			</footer>
-
-		<!-- Scripts -->
-			<script src="assets/js/jquery.min.js"></script>
-			<script src="assets/js/jquery.scrollex.min.js"></script>
-			<script src="assets/js/jquery.scrolly.min.js"></script>
-			<script src="assets/js/browser.min.js"></script>
-			<script src="assets/js/breakpoints.min.js"></script>
-			<script src="assets/js/util.js"></script>
-			<script src="assets/js/main.js"></script>
-
-	</body>
+				<div class="projects" style="margin-top:22px">
+					<article class="project"><div><div class="label">Project · Housing</div><h3>BiKU Living</h3><p>A platform for finding apartments, houses, and rentals around Yale.</p></div><a class="text-link" href="https://bikuliving.com/" target="_blank" rel="noreferrer">Explore BiKU Living ↗</a></article>
+					<article class="project"><div><div class="label">Project · Community</div><h3>Yale Africa Innovation Symposium</h3><p>A student-led symposium bringing together students, entrepreneurs, researchers, and practitioners working across African industries.</p></div><a class="text-link" href="https://www.yaleafricainnovation.org/" target="_blank" rel="noreferrer">Explore the symposium ↗</a></article>
+					<article class="project"><div><div class="label">Project · Yale</div><h3>Yoruba Dictionary</h3><p>A React and Flask app for searching and translating Yoruba words and phrases, with speech recognition and text-to-speech services.</p></div><a class="text-link" href="https://yorubadictionary.yale.edu/" target="_blank" rel="noreferrer">Visit the dictionary ↗</a></article>
+				</div>
+				<div class="actions"><a class="text-link" href="projects.html">More projects ↗</a><a class="text-link" href="coursework.html">Coursework ↗</a></div>
+			</div>
+		</section>
+		<section class="content" id="experience">
+			<div class="wrap">
+				<div class="section-head"><div><div class="label">Experience</div><h2>Where I’ve been.</h2></div><p>Good engineering is a team sport: understand the problem, make the system reliable, and keep learning.</p></div>
+				<div class="timeline">
+					<article class="role"><time>Aug 2025 — Present</time><div><h3>Software Engineer I · numo (formerly Triple)</h3><p>Building financial rewards infrastructure, partner APIs, validation tooling, and Next.js/React operations workflows. Improved a rewards-cache batch pipeline using Step Functions, Redshift, DynamoDB, and Terraform.</p></div><span class="place">Pittsburgh, PA</span></article>
+					<article class="role"><time>May — Aug 2025</time><div><h3>Research Assistant · Yale MacMillan Center</h3><p>Advanced Yoruba speech recognition and text-to-speech through Whisper fine-tuning and cloud deployment.</p></div><span class="place">New Haven, CT</span></article>
+					<article class="role"><time>Jan 2023 — Aug 2024</time><div><h3>Software Development Engineering Intern · Amazon</h3><p>Designed and deployed a Kotlin pipeline automating nationwide delivery database index updates from client service tickets, using EventBridge, Lambda, DynamoDB, Glue, and CloudWatch.</p></div><span class="place">Austin, TX</span></article>
+				</div>
+			</div>
+		</section>
+		<section class="content" id="about">
+			<div class="wrap">
+				<div class="section-head"><div><div class="label">A little more</div><h2>Grounded in curiosity.</h2></div><p>Yale University · B.S. in Computer Science, 2025. Outside of work: soccer, dance, table tennis, puzzle games, and languages.</p></div>
+				<ul class="skill-list" aria-label="Skills"><li>Python</li><li>TypeScript</li><li>Next.js</li><li>React</li><li>AWS</li><li>Google Cloud</li><li>Terraform</li><li>FastAPI</li><li>Flask</li><li>Pydantic</li><li>SQL</li><li>PostgreSQL</li><li>Docker</li><li>Kotlin</li><li>Java</li><li>Spanish</li><li>Yoruba</li></ul>
+			</div>
+		</section>
+		<section class="content" id="contact">
+			<div class="wrap contact"><div><div class="label">Say hello</div><h2>Let’s make something useful.</h2><p>Have an interesting problem or opportunity? I’d love to hear from you.</p></div><div class="contact-links"><a href="mailto:muyibola.aghedo@gmail.com">Email ↗</a><a href="https://www.linkedin.com/in/muyibolanle-aghedo-35ab59212/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="https://github.com/muy31" target="_blank" rel="noreferrer">GitHub (personal) ↗</a><a href="https://github.com/muyi-numo" target="_blank" rel="noreferrer">GitHub (work) ↗</a></div></div>
+		</section>
+	</main>
+	<footer class="wrap">© 2026 Muyibolanle Aghedo</footer>
+</body>
 </html>

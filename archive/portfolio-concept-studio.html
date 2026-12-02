@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="description" content="Colorful project-led portfolio concept for Muyibolanle Aghedo.">
+	<title>Muyibolanle Aghedo — Portfolio Concept 03</title>
+	<style>
+		:root { --cream:#fff8e9; --ink:#252147; --purple:#6b4fe0; --blue:#b9d8ff; --orange:#f08b62; --pink:#f5cad2; --line:#d9d3c8; --sans:"Avenir Next",Avenir,"Segoe UI",sans-serif; }
+		* { box-sizing:border-box; }
+		html { scroll-behavior:smooth; }
+		body { margin:0; background:var(--cream); color:var(--ink); font-family:var(--sans); }
+		a { color:inherit; }
+		.wrap { width:min(1120px, calc(100% - 48px)); margin:auto; }
+		.nav { display:flex; min-height:78px; align-items:center; justify-content:space-between; border-bottom:1px solid var(--line); }
+		.logo { font-weight:800; letter-spacing:-.04em; text-decoration:none; }
+		nav { display:flex; flex-wrap:wrap; gap:19px; align-items:center; }
+		nav a { color:#625e72; font-size:11px; text-decoration:none; }
+		nav a:hover, nav .selected { color:var(--purple); }
+		.hero { display:grid; grid-template-columns:1.2fr .8fr; align-items:center; gap:34px; padding:72px 0 66px; }
+		.kicker { display:inline-block; padding:8px 12px; border-radius:50px; background:var(--pink); font-size:10px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+		h1 { max-width:720px; margin:23px 0 18px; font-size:clamp(57px, 8vw, 94px); font-weight:850; line-height:.94; letter-spacing:-.085em; }
+		h1 .accent { color:var(--purple); }
+		.lead { max-width:580px; color:#625e72; font-size:16px; line-height:1.75; }
+		.actions { display:flex; flex-wrap:wrap; gap:11px; margin-top:28px; }
+		.btn { display:inline-flex; min-height:46px; align-items:center; padding:0 18px; border:1px solid var(--ink); border-radius:4px; text-decoration:none; font-size:11px; font-weight:750; transition:transform .2s; }
+		.btn:hover { transform:translateY(-3px); }
+		.btn.solid { border-color:var(--purple); background:var(--purple); color:white; }
+		.art { position:relative; min-height:385px; display:grid; place-items:center; }
+		.art-frame { position:relative; width:min(100%, 340px); aspect-ratio:.86; padding:13px; border-radius:180px 180px 12px 12px; background:var(--blue); transform:rotate(3deg); }
+		.art-frame img { width:100%; height:100%; border-radius:180px 180px 7px 7px; object-fit:cover; }
+		.sticker { position:absolute; right:-10px; top:30px; display:grid; width:90px; height:90px; place-items:center; border-radius:50%; background:var(--orange); font-size:11px; font-weight:800; text-align:center; transform:rotate(10deg); }
+		.note { position:absolute; bottom:9px; left:0; max-width:175px; padding:14px; background:var(--pink); font-size:11px; font-weight:650; line-height:1.45; transform:rotate(-5deg); }
+		.banner { overflow:hidden; padding:13px 0; background:var(--ink); color:var(--cream); font-size:11px; font-weight:750; letter-spacing:.16em; text-align:center; }
+		.banner span { color:var(--orange); padding:0 11px; }
+		section.content { padding:82px 0; border-bottom:1px solid var(--line); }
+		.heading { display:flex; align-items:end; justify-content:space-between; gap:25px; margin-bottom:31px; }
+		.number { color:var(--purple); font-size:11px; font-weight:800; letter-spacing:.12em; text-transform:uppercase; }
+		h2 { margin:10px 0 0; font-size:clamp(37px, 5vw, 56px); font-weight:800; line-height:1; letter-spacing:-.07em; }
+		.heading p { max-width:390px; color:#625e72; font-size:13px; line-height:1.7; }
+		.stats { display:grid; grid-template-columns:repeat(3,1fr); gap:13px; }
+		.stat { min-height:155px; padding:23px; border-radius:8px; }
+		.stat:nth-child(1) { background:var(--blue); }
+		.stat:nth-child(2) { background:var(--pink); }
+		.stat:nth-child(3) { background:#d7e9c9; }
+		.stat strong { display:block; font-size:30px; letter-spacing:-.05em; }
+		.stat p { max-width:245px; margin:10px 0 0; font-size:12px; line-height:1.55; }
+		.project-grid { display:grid; grid-template-columns:1fr 1fr; gap:17px; }
+		.project { min-height:260px; padding:26px; border:1px solid var(--line); border-radius:8px; display:flex; flex-direction:column; justify-content:space-between; }
+		.project:nth-child(1) { background:var(--blue); border-color:var(--blue); }
+		.project:nth-child(2) { background:var(--pink); border-color:var(--pink); }
+		.project:nth-child(3) { background:#d7e9c9; border-color:#d7e9c9; }
+		.project:nth-child(4) { background:var(--orange); border-color:var(--orange); }
+		.project-tag { font-size:10px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; }
+		.project h3 { margin:24px 0 10px; font-size:26px; line-height:1.06; letter-spacing:-.05em; }
+		.project p { max-width:430px; margin:0; color:#454054; font-size:12px; line-height:1.7; }
+		.project a { display:inline-block; margin-top:19px; font-size:11px; font-weight:800; text-underline-offset:4px; }
+		.experience { display:grid; grid-template-columns:.7fr 1.3fr; gap:45px; }
+		.experience-intro p { max-width:300px; color:#625e72; font-size:13px; line-height:1.75; }
+		.role-list { border-top:1px solid var(--line); }
+		.role { display:grid; grid-template-columns:130px 1fr; gap:20px; padding:20px 0; border-bottom:1px solid var(--line); }
+		.role time { color:var(--purple); font-size:10px; font-weight:800; line-height:1.6; }
+		.role h3 { margin:0 0 5px; font-size:16px; }
+		.role p { margin:0; color:#625e72; font-size:11px; line-height:1.65; }
+		.skills { display:flex; flex-wrap:wrap; gap:8px; }
+		.skills span { padding:9px 12px; border-radius:50px; background:white; font-size:10px; font-weight:650; }
+		.contact-box { display:flex; align-items:center; justify-content:space-between; gap:30px; padding:35px; border-radius:9px; background:var(--purple); color:white; }
+		.contact-box .number { color:#e4dcff; }
+		.contact-box p { max-width:440px; color:#eeeaff; font-size:13px; line-height:1.65; }
+		.contact-box .btn { border-color:white; color:white; }
+		.contact-box .btn:hover { background:white; color:var(--purple); }
+		footer { display:flex; justify-content:space-between; gap:20px; padding:22px 0; color:#625e72; font-size:10px; }
+		@media(max-width:760px) {
+			.wrap { width:calc(100% - 36px); }
+			.nav { align-items:flex-start; flex-direction:column; gap:14px; padding:19px 0; }
+			nav { gap:12px; }
+			.hero { grid-template-columns:1fr; gap:12px; padding:60px 0 45px; }
+			.art { min-height:350px; justify-self:center; width:100%; }
+			.heading { align-items:flex-start; flex-direction:column; gap:8px; }
+			.stats { grid-template-columns:1fr; }
+			.stat { min-height:0; }
+			.project-grid { grid-template-columns:1fr; }
+			.experience { grid-template-columns:1fr; gap:22px; }
+			.role { grid-template-columns:1fr; gap:5px; }
+			.contact-box { align-items:flex-start; flex-direction:column; padding:25px; }
+			section.content { padding:62px 0; }
+			footer { flex-direction:column; }
+		}
+		@media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *, *::before, *::after { transition-duration:.01ms !important; } }
+	</style>
+</head>
+<body>
+	<header class="wrap nav">
+		<a class="logo" href="#home">muyi aghedo<span style="color:var(--purple)">✳</span></a>
+		<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#journey">Journey</a><a href="#about">About</a><a href="#contact">Contact</a><a href="../index.html">01</a><a href="portfolio-concept-systems.html">02</a><a class="selected" href="portfolio-concept-studio.html" aria-current="page">03</a></nav>
+	</header>
+	<main>
+		<div class="wrap hero" id="home">
+			<div>
+				<div class="kicker">Engineer · curious human · Pittsburgh</div>
+				<h1>Good ideas,<br><span class="accent">built to work.</span></h1>
+				<p class="lead">Hey, I’m Muyi. I’m a full-stack software engineer with a backend focus—turning product and partner needs into dependable services and friendly interfaces.</p>
+				<div class="actions"><a class="btn solid" href="#work">See what I make ↓</a><a class="btn" href="mailto:muyibola.aghedo@gmail.com">Say hello ↗</a></div>
+			</div>
+			<div class="art"><div class="art-frame"><img src="../images/photo.jpg" alt="Portrait of Muyibolanle Aghedo"></div><div class="sticker">PYTHON<br>+ PEOPLE<br>+ PRODUCT</div><div class="note">Building useful software, from APIs to the interface.</div></div>
+		</div>
+		<div class="banner">PYTHON <span>✳</span> REACT <span>✳</span> CLOUD <span>✳</span> COLLABORATION <span>✳</span> DELIVERY</div>
+		<section class="content" id="work">
+			<div class="wrap">
+				<div class="heading"><div><div class="number">01 / Things I’ve built</div><h2>Work with a purpose.</h2></div><p>I’m happiest connecting thoughtful backend design with tools that make the whole product easier to use.</p></div>
+				<div class="stats">
+					<article class="stat"><strong>At scale</strong><p>numo matches thousands of live rewards offers against tens of billions of card transactions each month.</p></article>
+					<article class="stat"><strong>25+ API checks</strong><p>Built an end-to-end Python toolkit to validate partner APIs across environments.</p></article>
+					<article class="stat"><strong>Built from zero</strong><p>Created an event-triggered affiliate reward ingestion service and its scheduled fulfillment flow.</p></article>
+				</div>
+				<div class="project-grid" style="margin-top:17px">
+					<article class="project"><div><div class="project-tag">01 · Financial products</div><h3>Rewards platform workflows</h3><p>Python APIs, partner integrations, validation, and Next.js operations tooling for card rewards at numo.</p></div><div class="project-tag">Python · AWS · React · Terraform</div></article>
+					<article class="project"><div><div class="project-tag">02 · Language access</div><h3>Yoruba Dictionary at Yale</h3><p>Search and translate Yoruba words and phrases with speech recognition and text-to-speech in a React and Flask app.</p><a href="https://yorubadictionary.yale.edu/" target="_blank" rel="noreferrer">Try the dictionary ↗</a></div><div class="project-tag">React · Flask · Google Cloud</div></article>
+					<article class="project"><div><div class="project-tag">03 · Research</div><h3>Yoruba speech technology</h3><p>Fine-tuned open-source Whisper models for Yoruba speech recognition and advanced cloud deployment for the Yale Yoruba Language Program.</p></div><div class="project-tag">Whisper · Python · Cloud</div></article>
+					<article class="project"><div><div class="project-tag">04 · Cloud systems</div><h3>Delivery index automation</h3><p>Designed and deployed an Amazon Kotlin pipeline automating updates to a nationwide delivery database index.</p></div><div class="project-tag">Kotlin · AWS · DynamoDB</div></article>
+				</div>
+			</div>
+		</section>
+		<section class="content" id="journey">
+			<div class="wrap experience">
+				<div class="experience-intro"><div class="number">02 / The journey</div><h2>Learning by building.</h2><p>From research to financial infrastructure, each role has brought a new system to understand and a new team to learn from.</p></div>
+				<div class="role-list">
+					<article class="role"><time>Aug 2025 — Now<br>Pittsburgh, PA</time><div><h3>Software Engineer I · numo (formerly Triple)</h3><p>Card rewards platform, partner integrations, Python API validation, React/Next.js workflows, and cloud infrastructure.</p></div></article>
+					<article class="role"><time>May — Aug 2025<br>New Haven, CT</time><div><h3>Research Assistant · Yale MacMillan Center</h3><p>Yoruba speech recognition, text-to-speech, and cloud deployment for the Yale Yoruba Language Program.</p></div></article>
+					<article class="role"><time>Jan 2023 — Aug 2024<br>Austin, TX</time><div><h3>Software Development Engineering Intern · Amazon</h3><p>Kotlin automation pipeline built with EventBridge, Lambda, DynamoDB, Glue, and CloudWatch.</p></div></article>
+				</div>
+			</div>
+		</section>
+		<section class="content" id="about">
+			<div class="wrap">
+				<div class="heading"><div><div class="number">03 / Beyond the job title</div><h2>A few more details.</h2></div><p>Yale University, B.S. in Computer Science (2025). I like soccer, dance, table tennis, puzzle games, and learning languages.</p></div>
+				<div class="skills" aria-label="Skills"><span>Python</span><span>TypeScript</span><span>Next.js</span><span>React</span><span>JavaScript</span><span>Java</span><span>Kotlin</span><span>AWS</span><span>Google Cloud</span><span>Terraform</span><span>FastAPI</span><span>Flask</span><span>Pydantic</span><span>SQL</span><span>PostgreSQL</span><span>Docker</span><span>Datadog</span><span>Spanish</span><span>Yoruba</span></div>
+			</div>
+		</section>
+		<section class="content" id="contact">
+			<div class="wrap contact-box"><div><div class="number">04 / Get in touch</div><h2>Let’s build something useful.</h2><p>Want to talk software, language technology, or a new opportunity? Drop me a note.</p></div><div class="actions"><a class="btn" href="mailto:muyibola.aghedo@gmail.com">Email ↗</a><a class="btn" href="https://www.linkedin.com/in/muyibolanle-aghedo-35ab59212/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a class="btn" href="https://github.com/muy31" target="_blank" rel="noreferrer">GitHub ↗</a></div></div>
+		</section>
+	</main>
+	<footer class="wrap"><span>© 2026 Muyibolanle Aghedo</span><span>Concept 03 — Studio / project-led</span></footer>
+</body>
+</html>
